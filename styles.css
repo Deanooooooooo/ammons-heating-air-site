@@ -45,13 +45,14 @@ img { display: block; max-width: 100%; }
   text-decoration: none;
 }
 .brand-mark {
-  display: grid;
-  place-items: center;
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  background: var(--navy);
-  color: #fff;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 18px rgba(13, 27, 42, .1);
+  flex: 0 0 auto;
 }
 .topbar nav {
   display: flex;
