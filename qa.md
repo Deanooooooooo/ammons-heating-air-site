@@ -38,17 +38,16 @@
 
 ## Testimonial / Review Audit
 
-- Google Maps was opened manually via browser automation and confirmed profile basics, but the public logged-out view did not expose full review cards/text.
-- HVACService profile mirror exposed Google-derived review context naming:
-  - James Holland: same-day response, within two hours, technicians explained fault.
-  - Brenda Gainey: DIY attempt before calling, technician Jose restored system.
-  - Karen Seighman: part failure/leak, part obtained, heat restored.
-- Those Google-derived summaries are documented internally only and are not used as testimonial cards because testimonials must be exact quotes.
-- Public testimonial cards use exact snippets only:
-  - Facebook mention snippet: "When you contact the best around your stuff gets fixed fast and RIGHT!"
-  - Facebook group recommendation snippet: "Ammons heating and air best around."
-  - Thumbtack review snippet: "Highly recommend this business and we will absolutely use them for any future needs"
-- No reviewer names are invented. Where a name is not accessible, the visible card labels only the source type.
+- Google Maps was opened manually via browser automation and confirmed profile basics, but the public logged-out Maps view did not expose full review cards/text.
+- Google Search local-review routes hit bot protection, so they were not used.
+- Thumbtack profile opened successfully and exposes Google-origin review text with "From Google" labels.
+- Public testimonial cards now use exact Google review excerpts only:
+  - MONICA H.: "John and his team was very quick to respond. They diagnosed the issue and had it repaired quickly."
+  - Concerned E.: "He fixed the problem right away and explain what was wrong."
+  - Cadman013: "Super quick to respond and reply when you reach out for help."
+- Longer available Google review text from Cadman013 was reviewed, but a concise exact excerpt was selected to avoid an oversized card.
+- Facebook/group recommendation snippets were removed from testimonial cards because the business has substantial Google review proof.
+- No reviewer names are invented.
 - Per-review star rows were removed because exact per-review ratings were not accessible for the selected snippets.
 - No review count is shown on the public page or schema.
 
